@@ -225,34 +225,6 @@
     Poison: 0.0
     Radiation: 0.0
 
-# immune to everything except physical and heat damage; vulnerable to holy damage because they're undead, but not as vulnerable as a ghost or demon would be
-- type: damageModifierSet
-  id: Skeleton
-  coefficients:
-    Blunt: 1.1
-    Slash: 0.8
-    Piercing: 0.6
-    Cold: 0.0
-    Poison: 0.0
-    Radiation: 0.0
-    Asphyxiation: 0.0
-    Bloodloss: 0.0
-    Cellular: 0.0
-    Holy: 0.5
-  flatReductions:
-    Blunt: 5
-
-# hurt a lot by blunt, immune to a good amount of other stuff because they're a cookie
-- type: damageModifierSet
-  id: Gingerbread
-  coefficients:
-    Blunt: 1.5
-    Cold: 0.0
-    Radiation: 0.5
-    Asphyxiation: 0.0
-    Bloodloss: 0.0
-    Cellular: 0.0
-
 # Represents which damage types should be modified
 # in relation to how they cause bleed rate.
 # Make sure to add any new damage type here.

@@ -292,22 +292,6 @@
 
 - type: entity
   parent: BaseVendingMachineRestock
-  id: VendingMachineRestockNutriMax
-  name: NutriMax restock box
-  description: We'll make your thumbs green with our tools. Let's get to harvesting! Load into a NutriMax vending machine.
-  components:
-  - type: VendingMachineRestock
-    canRestock:
-    - NutriMaxInventory
-  - type: Sprite
-    layers:
-    - state: base
-    - state: green_bit
-      shader: unshaded
-    - state: refill_plant
-
-- type: entity
-  parent: BaseVendingMachineRestock
   id: VendingMachineRestockPTech
   name: PTech restock box
   description: All the bureaucracy you can handle, and more! Load into the PTech vending machine to get started.
@@ -361,38 +345,6 @@
     - state: green_bit
       shader: unshaded
     - state: refill_sec
-
-- type: entity
-  parent: BaseVendingMachineRestock
-  id: VendingMachineRestockSalvageEquipment
-  name: Salvage Vendor restock box
-  description: Strike the earth ere the space carp nip your behind! Slam into a salvage vendor to begin.
-  components:
-  - type: VendingMachineRestock
-    canRestock:
-    - SalvageEquipmentInventory
-  - type: Sprite
-    layers:
-    - state: base
-    - state: green_bit
-      shader: unshaded
-    - state: refill_salvage
-
-- type: entity
-  parent: BaseVendingMachineRestock
-  id: VendingMachineRestockSeeds
-  name: MegaSeed restock box
-  description: A label says they're heirloom seeds, passed down from our ancestors. Pack it into the MegaSeed Servitor!
-  components:
-  - type: VendingMachineRestock
-    canRestock:
-    - MegaSeedServitorInventory
-  - type: Sprite
-    layers:
-    - state: base
-    - state: green_bit
-      shader: unshaded
-    - state: refill_plant
 
 - type: entity
   parent: BaseVendingMachineRestock

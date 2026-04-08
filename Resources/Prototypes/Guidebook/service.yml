@@ -5,7 +5,6 @@
   filterEnabled: True
   children:
   - Bartender
-  - Botany
   - Chef
   - Janitorial
   
@@ -14,11 +13,6 @@
   name: guide-entry-bartender
   text: "/ServerInfo/Guidebook/Service/Bartender.xml"
   filterEnabled: True
-
-- type: guideEntry
-  id: Botany
-  name: guide-entry-botany
-  text: "/ServerInfo/Guidebook/Service/Botany.xml"
 
 - type: guideEntry
   id: Chef

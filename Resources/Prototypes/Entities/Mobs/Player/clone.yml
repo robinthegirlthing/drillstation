@@ -49,7 +49,6 @@
   # Also ZombieComponent overwrites the old replacement accent, because you can only have one at a time.
   - RussianAccent
   - ScrambledAccent
-  - SkeletonAccent
   - SlurredAccent
   - SouthernAccent
   - SpanishAccent
@@ -115,7 +114,6 @@
   - Speech
   - TemperatureProtection
   - TypingIndicator
-  - ScaleVisuals # for dwarf height
   eventComponents:
   # these need special treatment in the event subscription
   - Inventory # arachnid pockets and diona feet

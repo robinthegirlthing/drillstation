@@ -71,14 +71,6 @@
   - chat-speech-verb-insect-2
 
 - type: speechVerb
-  id: Skeleton
-  name: chat-speech-verb-name-skeleton
-  speechVerbStrings:
-  - chat-speech-verb-skeleton-1
-  - chat-speech-verb-skeleton-2
-  - chat-speech-verb-skeleton-3
-
-- type: speechVerb
   id: Slime
   name: chat-speech-verb-name-slime
   speechVerbStrings:

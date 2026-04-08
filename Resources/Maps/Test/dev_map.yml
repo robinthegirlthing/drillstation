@@ -16557,13 +16557,6 @@ entities:
     - type: Transform
       pos: 49.5,26.5
       parent: 1
-- proto: VendingMachineSalvage
-  entities:
-  - uid: 2656
-    components:
-    - type: Transform
-      pos: 39.5,52.5
-      parent: 1
 - proto: VendingMachineSciDrobe
   entities:
   - uid: 815
