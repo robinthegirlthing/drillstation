@@ -2,8 +2,6 @@
   id: BasicCalmEventsTable
   table: !type:AllSelector # we need to pass a list of rules, since rules have further restrictions to consider via StationEventComp
     children:
-    - id: AnomalySpawn
-    - id: BluespaceArtifact
     - id: BluespaceLocker
     - id: BreakerFlip
     - id: BureaucraticError
@@ -39,7 +37,6 @@
   table: !type:AllSelector # we need to pass a list of rules, since rules have further restrictions to consider via StationEventComp
     children:
     - id: DragonSpawn
-    - id: NinjaSpawn
     - id: ParadoxCloneSpawn
     - id: SleeperAgents
     - id: ZombieOutbreak
@@ -94,34 +91,6 @@
     delay:
       min:  40
       max:  60
-
-- type: entity
-  id: AnomalySpawn
-  parent: BaseStationEventShortDelay
-  components:
-  - type: StationEvent
-    startAnnouncementColor: "#18abf5"
-    startAudio:
-      path: /Audio/Announcements/announce.ogg
-    weight: 8
-    duration: 35
-  - type: AnomalySpawnRule
-
-- type: entity
-  id: BluespaceArtifact
-  parent: BaseStationEventShortDelay
-  components:
-  - type: GameRule
-    delay:
-      min:  30
-      max:  30
-  - type: StationEvent
-    startAnnouncementColor: "#18abf5"
-    startAudio:
-      path: /Audio/Announcements/announce.ogg
-    weight: 8
-    duration: 35
-  - type: BluespaceArtifactRule
 
 - type: entity
   id: BluespaceLocker
@@ -200,58 +169,6 @@
       pickPlayer: false
       mindRoles:
       - MindRoleDragon
-  - type: DynamicRuleCost
-    cost: 75
-
-- type: entity
-  parent: BaseGameRule
-  id: NinjaSpawn
-  components:
-  - type: StationEvent
-    weight: 6
-    duration: null
-    earliestStart: 30
-    reoccurrenceDelay: 20
-    minimumPlayers: 30
-  - type: SpaceSpawnRule
-  - type: AntagLoadProfileRule
-  - type: AntagObjectives
-    objectives:
-    - StealResearchObjective
-    - DoorjackObjective
-    - SpiderChargeObjective
-    - TerrorObjective
-    - MassArrestObjective
-    - NinjaSurviveObjective
-  - type: AntagSelection
-    agentName: ninja-round-end-agent-name
-    definitions:
-    - spawnerPrototype: SpawnPointGhostSpaceNinja
-      min: 1
-      max: 1
-      pickPlayer: false
-      startingGear: SpaceNinjaGear
-      roleLoadout:
-      - RoleSurvivalSpaceNinja
-      briefing:
-        text: ninja-role-greeting
-        color: Green
-        sound: /Audio/Misc/ninja_greeting.ogg
-      components:
-      - type: SpaceNinja
-      - type: NpcFactionMember
-        factions:
-        - Syndicate
-      - type: AutoImplant
-        implants:
-        - DeathAcidifierImplant
-      - type: RandomMetadata
-        nameSegments:
-        - NamesNinjaTitle
-        - NamesNinja
-        nameFormat: name-format-ninja
-      mindRoles:
-      - MindRoleNinja
   - type: DynamicRuleCost
     cost: 75
 

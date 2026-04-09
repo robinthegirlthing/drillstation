@@ -40,15 +40,11 @@
     interfaces:
       enum.LatheUiKey.Key:
         type: LatheBoundUserInterface
-      enum.ResearchClientUiKey.Key:
-        type: ResearchClientBoundUserInterface
   - type: Transform
     anchored: true
   - type: Pullable
   - type: StaticPrice
     price: 800
-  - type: ResearchClient
-  - type: TechnologyDatabase
   - type: ApcPowerReceiver
     powerLoad: 150
   - type: PowerState
@@ -94,7 +90,7 @@
   id: Autolathe
   parent: BaseLatheLube
   name: autolathe
-  description: It produces basic items using metal and glass. Has the ability to process blueprints to print new recipes.
+  description: It produces basic items using metal and glass.
   components:
   - type: Sprite
     sprite: Structures/Machines/autolathe.rsi
@@ -142,18 +138,6 @@
     emagStaticPacks:
     - SecurityAmmoStatic
     - SyndicateAmmoStatic
-  - type: BlueprintReceiver
-    whitelist:
-      tags:
-      - BlueprintAutolathe
-  - type: ContainerContainer
-    containers:
-      machine_board: !type:Container
-      machine_parts: !type:Container
-      blueprint: !type:Container
-  - type: EmptyOnMachineDeconstruct
-    containers:
-    - blueprint
 
 - type: entity
   id: AutolatheHyperConvection
@@ -198,20 +182,6 @@
     staticPacks:
     - ChemistryStatic
     - SurgeryStatic
-    dynamicPacks:
-    - AdvancedTools
-    - ScienceEquipment
-    - ScienceExplosives
-    - ScienceClothing
-    - PowerCells
-    - ScienceWeapons
-    - Mining
-    - AtmosTools
-    - EngineeringWeapons
-    - Chemistry
-    - Janitor
-    - Instruments
-    - Equipment
   - type: EmagLatheRecipes
     emagDynamicPacks:
     - SecurityAmmo
@@ -259,15 +229,6 @@
     - CargoBoardsStatic
     - MedicalBoardsStatic
     - EngineeringBoardsStatic
-    dynamicPacks:
-    - EngineeringBoards
-    - CargoBoards
-    - MedicalBoards
-    - ServiceBoards
-    - ScienceBoards
-    - CameraBoards
-    - MechBoards
-    - ShuttleBoards
   - type: EmagLatheRecipes
     emagDynamicPacks:
     - SecurityBoards
@@ -311,56 +272,12 @@
     - RoboticsStatic
     - BorgModulesStatic
     - BorgLimbsStatic
-    dynamicPacks:
-    - Robotics
-    - BorgModules
-    - MechParts
-    - MechEquipment
   - type: MaterialStorage
     whitelist: *StandardMaterialWhitelist
   - type: OreSiloClient
   - type: GuideHelp
     guides:
     - Robotics
-
-- type: entity
-  id: Biofabricator
-  parent: BaseLathe
-  name: biocube fabricator
-  description: Produces animal cubes using biomass.
-  components:
-  - type: Sprite
-    sprite: Structures/Machines/biofabricator.rsi
-    snapCardinals: true
-    layers:
-    - state: icon
-      map: ["enum.LatheVisualLayers.IsRunning"]
-      color: "#ffaa99"
-    - state: unlit
-      shader: unshaded
-      map: ["enum.PowerDeviceVisualLayers.Powered"]
-      color: "#ffaaaa"
-    - state: inserting
-      map: ["enum.MaterialStorageVisualLayers.Inserting"]
-      color: "#ffaaaa"
-    - state: panel
-      map: ["enum.WiresVisualLayers.MaintenancePanel"]
-  - type: Machine
-    board: BiofabricatorMachineCircuitboard
-  - type: MaterialStorage
-    ignoreColor: true
-    whitelist:
-      tags:
-        - Sheet
-        - RawMaterial
-  - type: Lathe
-    idleState: icon
-    runningState: building
-    staticPacks:
-    - FriendlyCubesStatic
-  - type: EmagLatheRecipes
-    emagStaticPacks:
-    - HostileCubesStatic
 
 - type: entity
   id: SecurityTechFab
@@ -391,15 +308,6 @@
     - SecurityPracticeStatic
     - SecurityAmmoStatic
     - SecurityWeaponsStatic
-    dynamicPacks:
-    - SalvageSecurityBoards
-    - SalvageSecurityWeapons
-    - SecurityEquipment
-    - SecurityBoards
-    - SecurityExplosives
-    - SecurityAmmo
-    - SecurityWeapons
-    - SecurityDisablers
   - type: EmagLatheRecipes
     emagStaticPacks:
     - SyndicateAmmoStatic
@@ -472,8 +380,6 @@
     - MedicalClothingStatic
     - EmptyMedkitsStatic
     - SurgeryStatic
-    dynamicPacks:
-    - Chemistry
   - type: Machine
     board: MedicalTechFabCircuitboard
   - type: StealTarget
@@ -524,53 +430,6 @@
   - type: MaterialStorage
     whitelist: *StandardMaterialWhitelist
   - type: OreSiloClient
-
-- type: entity
-  id: Biogenerator
-  parent: BaseLathe
-  name: biogenerator
-  description: Converts plants into biomass, which can be used to construct useful items.
-  components:
-  - type: Sprite
-    sprite: Structures/Machines/biofabricator.rsi
-    snapCardinals: true
-    layers:
-    - state: icon
-      map: ["enum.LatheVisualLayers.IsRunning"]
-    - state: unlit
-      shader: unshaded
-      map: ["enum.PowerDeviceVisualLayers.Powered"]
-    - state: inserting
-      map: ["enum.MaterialStorageVisualLayers.Inserting"]
-    - state: panel
-      map: ["enum.WiresVisualLayers.MaintenancePanel"]
-  - type: Machine
-    board: BiogeneratorMachineCircuitboard
-  - type: MaterialStorage
-  - type: ProduceMaterialExtractor
-  - type: ItemSlots
-    slots:
-      beaker_slot:
-        name: lathe-component-output-slot-beaker-name
-        whitelist:
-          components:
-          - FitsInDispenser
-  - type: ContainerContainer
-    containers:
-      machine_board: !type:Container
-      machine_parts: !type:Container
-      beaker_slot: !type:ContainerSlot
-  - type: Lathe
-    reagentOutputSlotId: beaker_slot
-    idleState: icon
-    runningState: building
-    staticPacks:
-    - BioGenIngredientsStatic
-    - BioGenMaterialsStatic
-  - type: EmagLatheRecipes
-    emagStaticPacks:
-    - BioGenEmagStatic
-    - HostileCubesStatic
 
 - type: entity
   parent: BaseLathe
@@ -688,8 +547,6 @@
     - FloorConcreteTilesStatic
     - CircuitFloorsStatic
     - FloorMarbleTilesStatic
-    dynamicPacks:
-    - FauxTiles
   - type: MaterialStorage
     whitelist: *StandardMaterialWhitelist
   - type: OreSiloClient
