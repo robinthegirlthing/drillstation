@@ -2316,8 +2316,6 @@
           Quantity: 5
   - type: Extractable
     grindableSolutionName: food
-  - type: Seed
-    seedId: bungo
   - type: SpaceGarbage
   - type: BadFood
 
@@ -2425,7 +2423,6 @@
     butcheringType: Knife
     spawned:
     - id: CarvedPumpkin
-    - id: PumpkinSeeds
   - type: Tag
     tags:
     - Fruit
@@ -2603,8 +2600,6 @@
           Quantity: 1
   - type: Extractable
     grindableSolutionName: food
-  - type: Seed
-    seedId: cherry
   - type: SpaceGarbage
   - type: BadFood
 

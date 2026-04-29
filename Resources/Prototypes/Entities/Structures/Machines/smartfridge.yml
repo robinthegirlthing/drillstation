@@ -52,7 +52,6 @@
       - FitsInDispenser
       - Pill
       - Produce
-      - Seed
       tags:
       - PillCanister
       - Bottle

@@ -21,7 +21,6 @@ public sealed partial class PowerCellSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
-        InitializeRelay();
 
         SubscribeLocalEvent<PowerCellSlotComponent, ContainerIsInsertingAttemptEvent>(OnCellSlotInsertAttempt);
         SubscribeLocalEvent<PowerCellSlotComponent, EntInsertedIntoContainerMessage>(OnCellSlotInserted);

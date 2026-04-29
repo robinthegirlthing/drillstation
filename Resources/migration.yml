@@ -122,7 +122,6 @@ WarpPointBeaconService: null
 
 # 2023-12-30
 ClothingEyesGlassesCosmeticSunglasses: ClothingEyesGlassesSunglasses
-SpawnPointAssistant: SpawnPointPassenger
 
 # 2024-01-05
 DrinkGoldschlagerBottleFull: DrinkGildlagerBottleFull
@@ -348,13 +347,6 @@ DoorRemoteFirefight: null
 
 # 2024-06-03
 AirlockServiceCaptainLocked: AirlockCaptainLocked
-
-#2024-06-05
-DisasterVictimSpawner: CommandVisitorSpawner
-LostCargoTechnicianSpawner: VisitorCargoTechnicianSpawner
-ClownTroupeSpawner: VisitorClownSpawner
-TravelingChefSpawner: VisitorChefSpawner
-SyndieDisasterVictimSpawner: SyndieVisitorSpawner
 
 # 2024-06-15
 ClothingOuterCoatInspector: ClothingOuterCoatJensen
@@ -603,13 +595,6 @@ MailCentcommRetributionSpam: MailSpamLetter
 MailEvilLizardSpam: MailSpamLetter
 MailParentsNeedMoneySpam: MailSpamLetter
 
-# 2025-04-15
-SimpleXenoArtifact: ComplexXenoArtifact
-MediumXenoArtifact: ComplexXenoArtifact
-SimpleXenoArtifactItem: ComplexXenoArtifactItem
-MediumXenoArtifactItem: ComplexXenoArtifactItem
-VariedXenoArtifactItem: ComplexXenoArtifactItem
-
 # 2025-04-19
 ClothingOuterHardsuitSyndicate: ClothingOuterEVASuitSyndicate
 AirlockMaintCommonLocked: AirlockMaintLocked
@@ -772,17 +757,6 @@ BorgModuleAdvancedChemical: BorgModuleAdvancedTopical
 
 # 2026-01-14
 HeadHuman: OrganHumanHead
-HeadSkeleton: OrganSkeletonPersonHead
-LeftArmHuman: OrganHumanArmLeft
-LeftArmSkeleton: OrganSkeletonPersonArmLeft
-LeftHandSkeleton: OrganSkeletonPersonHandLeft
-LeftLegHuman: OrganHumanLegLeft
-LeftLegSkeleton: OrganSkeletonPersonLegLeft
-RightArmHuman: OrganHumanArmRight
-RightHandSkeleton: OrganSkeletonPersonHandRight
-RightLegHuman: OrganHumanLegRight
-TorsoSkeleton: OrganSkeletonPersonTorso
-RightArmSkeleton: OrganSkeletonPersonArmRight
 
 # 2026-01-19
 TowelColorPurple: null

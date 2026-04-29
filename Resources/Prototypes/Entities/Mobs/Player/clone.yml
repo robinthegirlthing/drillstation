@@ -62,7 +62,6 @@
   - CommandStaff
   - MindShield
   - MimePowers
-  - SpaceNinja
   - Thieving
 
 # antag roles
@@ -121,7 +120,6 @@
   - Vocal # voice sounds
   - Storage # slime storage
   - Rootable # diona
-  - Sericulture # arachnids
   - MovementSpeedModifier # moths when weightless
   - JumpAbility # vulp leaping
   copyEquipment: null

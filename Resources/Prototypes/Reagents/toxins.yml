@@ -7,11 +7,6 @@
   color: "#cf3600"
   physicalDesc: reagent-physical-desc-opaque
   contrabandSeverity: Minor
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: 10
-  - !type:PlantAdjustHealth
-    amount: -5
   metabolisms:
     Bloodstream:
       effects:
@@ -30,11 +25,6 @@
   physicalDesc: reagent-physical-desc-exotic-smelling
   allowedDepartments:
   - Medical
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: 10
-  - !type:PlantAdjustHealth
-    amount: -5
   metabolisms:
     Bloodstream:
       effects:
@@ -131,13 +121,6 @@
   color: "#a1000b"
   boilingPoint: 78.2 # This isn't a real chemical...
   meltingPoint: -19.4
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: 20
-  - !type:PlantAdjustWeeds
-    amount: -4
-  - !type:PlantAdjustHealth
-    amount: -8
   reactiveEffects:
     Acidic:
       methods: [ Touch ]
@@ -240,13 +223,6 @@
   recognizable: true
   boilingPoint: 337.0
   meltingPoint: 10.31
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: 10
-  - !type:PlantAdjustWeeds
-    amount: -2
-  - !type:PlantAdjustHealth
-    amount: -5
   reactiveEffects:
     Acidic:
       methods: [ Touch ]
@@ -289,9 +265,6 @@
   color: "#00ff5f"
   boilingPoint: 340282300 # Ethidium bromide, which doesn't boil.
   meltingPoint: 261.0
-  plantMetabolism:
-  - !type:PlantAdjustMutationLevel
-    amount: 1
   metabolisms:
     Bloodstream:
       effects:
@@ -315,9 +288,6 @@
         damage:
           types:
             Asphyxiation: 5
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: 10
 
 - type: reagent
   id: Lexorin
@@ -343,9 +313,6 @@
   physicalDesc: reagent-physical-desc-opaque
   flavor: bitter
   color: "#77b58e"
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: 10
   metabolisms:
     Bloodstream:
       effects:
@@ -642,11 +609,6 @@
   contrabandSeverity: Syndicate
   flavor: medicine
   color: "#435166"
-  plantMetabolism:
-  - !type:PlantMutateChemicals
-    randomPickBotanyReagent: EvilRandomFillSolution
-  - !type:PlantAdjustToxins
-    amount: 10
   metabolisms:
     Bloodstream:
       effects:

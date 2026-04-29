@@ -82,12 +82,6 @@
     - id: CrateServiceReplacementLights
     - id: CrateServiceBureaucracy
     - id: PetCarrier
-    - id: CrateHydroponicsTools
-    - id: CrateHydroponicsSeeds
-    - id: CrateHydroponicsSeedsExotic
-      weight: 0.5
-    - id: CrateHydroponicsSeedsMedicinal
-      weight: 0.5
     - id: CrateServiceJanitorialSupplies
     - id: JanitorialTrolley
       weight: 0.2

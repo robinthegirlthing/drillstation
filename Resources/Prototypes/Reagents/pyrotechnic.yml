@@ -7,11 +7,6 @@
       methods: [ Touch ]
       effects:
         - !type:Flammable
-  plantMetabolism:
-    - !type:PlantAdjustWeeds
-      amount: -2
-    - !type:PlantAdjustHealth
-      amount: -2
 
 - type: reagent
   id: Thermite

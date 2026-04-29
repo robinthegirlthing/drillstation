@@ -66,11 +66,6 @@
         - !type:ReagentCondition
           reagent: Dylovene
           min: 15
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: -10
-  - !type:PlantAdjustHealth
-    amount: 1
 
 - type: reagent
   id: Diphenhydramine
@@ -180,12 +175,6 @@
   physicalDesc: reagent-physical-desc-fizzy
   flavor: medicine
   color: "#0091ff"
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: -5
-  - !type:PlantAdjustHealth
-    amount: 5
-  - !type:PlantCryoxadone {}
   metabolisms:
     Bloodstream:
       effects:
@@ -583,11 +572,6 @@
   physicalDesc: reagent-physical-desc-acrid
   flavor: medicine
   color: "#c8ff75"
-  plantMetabolism:
-    - !type:PlantAdjustToxins
-      amount: 6
-    - !type:PlantPhalanximine
-      minScale: 4
   metabolisms:
     Bloodstream:
       metabolismRate: 0.1
@@ -732,9 +716,6 @@
   physicalDesc: reagent-physical-desc-starry
   flavor: medicine
   color: "#2b2f77"
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: -5
   metabolisms:
     Bloodstream:
       effects:
@@ -1182,9 +1163,6 @@
         damage:
           types:
             Holy: 0.5
-  plantMetabolism:
-  - !type:PlantAdjustWater
-    amount: 1
   tileReactions:
   - !type:ExtinguishTileReaction { }
 
@@ -1336,12 +1314,6 @@
   flavor: medicine
   color: "#86a5bd"
   worksOnTheDead: true
-  plantMetabolism:
-  - !type:PlantAdjustToxins
-    amount: -5
-  - !type:PlantAdjustHealth
-    amount: 5
-  - !type:PlantCryoxadone {}
   metabolisms:
     Bloodstream:
       effects:

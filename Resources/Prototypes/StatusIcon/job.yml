@@ -353,14 +353,6 @@
 
 - type: jobIcon
   parent: JobIcon
-  id: JobIconPassenger
-  icon:
-    sprite: *icon-rsi
-    state: Passenger
-  jobName: job-name-passenger
-
-- type: jobIcon
-  parent: JobIcon
   id: JobIconVisitor
   icon:
     sprite: *icon-rsi
@@ -396,15 +388,6 @@
     sprite: *icon-rsi
     state: Cluwne
   jobName: job-name-cluwne
-  isCrewJob: false
-
-- type: jobIcon
-  parent: JobIcon
-  id: JobIconNinja
-  icon:
-    sprite: *icon-rsi
-    state: Ninja
-  jobName: job-name-ninja
   isCrewJob: false
 
 - type: jobIcon
